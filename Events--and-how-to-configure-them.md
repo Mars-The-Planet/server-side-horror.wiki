@@ -2,6 +2,11 @@ Here you can learn about all of the events from this mod and how their configs w
 
 Most events have two config options: the first to enable/disable events, and the second to set the chance of the event occurring per tick. So, for example, if the chance is set to 500 000, the event has a chance of happening 1 in 500 000 per tick, meaning 0,0002% per tick
 
+### Grace Period
+You can set after how many days the events described below start happening.
+
+`grace_period` by default set to `3` -> events start happening after 3 days from starting the server
+
 ## Herobrine Starer
 Spawns a Herobrine starting at a random player. When spawning him, the mod always ensures there's a line of sight between the random player and Herobrine. When the player looks at him, he disappears. 
 
