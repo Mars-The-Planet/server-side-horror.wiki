@@ -4,4 +4,5 @@ To learn how to configure my mods made with Deimos [check out this page](https:/
 
 ***
 
-* 
+* [Events](https://github.com/Mars-The-Planet/server-side-horror/wiki/Events-and-how-to-configure-them)
+* [Structures](https://github.com/Mars-The-Planet/server-side-horror/wiki/Structures-and-how-to-configure-them)
