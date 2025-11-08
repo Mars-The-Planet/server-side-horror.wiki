@@ -104,4 +104,37 @@ Removes all leaves in a random area.
 `removing_leaves_enable` by default set to `false`
 
 ## Random Signs
-Places random signs near players. The text on the sign is taken from a list of possible sign tests in the config file. If you want to configure this list you have to have three `\n` for every new line in every entry, and every line needs to have some text so you will need to put at least a space on every line. So the smallest possible entry looks like this: ` \n \n \n `.
+Places random signs near players. The text on the sign is taken from a list of possible sign tests in the config file. If you want to configure this list, you will have to have three `\n`, one for each line in the entry, and every line needs to have text, so you will need to put at least a space on every line. So the smallest possible entry looks like this: ` \n \n \n `.
+
+`random_signs_chance` by default set to `500000`
+
+`random_signs_enable` by default set to `true`
+
+`random_signs_texts` by default set to 
+```
+"GG\n \n \n ",
+            " \nBehind you\n \n ",
+            " \nBAF\n \n ",
+            " \n \n \nGG",
+            " \n \n \n ",
+            "null\n \n \n ",
+            "Help!\nNull is here!\nTell everyone\nabout me!",
+            "Leave\n \n \n:)",
+            "I am\nwatching\n \n ",
+            " \nYou shouldn’t\nbe here\n ",
+            "I saw what\nyou did\n \n ",
+            "This world\nisn’t yours\n \n ",
+            "You don’t\nbelong here\n \n ",
+            "The door\nis open\n \n ",
+            "It’s already\ninside\n \n ",
+            "I was here\n \n \n ",
+            "DO NOT\n \n \nFORGET",
+            "DO NOT\n \nRUN\n ",
+            " \nI can’t feel\nmy hands\n ",
+            "It hurts to\nbreathe\n \n ",
+            "Buried alive\n \n \n ",
+            "Still here\n \n \n ",
+            "EZ\n \n \n ",
+            "Projekt_M\nwas here\n \n ",
+            "I am from Mars\n \n \n "
+```
