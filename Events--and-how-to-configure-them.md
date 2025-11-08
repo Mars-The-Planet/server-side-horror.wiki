@@ -35,7 +35,7 @@ Jump scares a random player with a face of Herobrine made from particles.
 ## Long Night
 This event can start only at midnight. When it starts, the moon stops moving, and after that, there is a one in 12 000 ticks chance that the moon will start moving again. 
 
-`long_night_chance` by default set to `75` -> meaning the chance is one in 75 midnights
+`long_night_chance` by default set to `75` -> the chance is one in 75 midnights
 
 `long_night_enable` by default set to `true`
 
