@@ -10,8 +10,17 @@ Spawns a Herobrine starting at a random player. When spawning him, the mod alway
 `herobrine_starer_enable` by default set to `true`
 
 ## Fake Joiner
-Picks a random player who has previously joined the game and fakes them joining the server. The mod sends a fake player joining message and adds the fake player to the tab. There is also a 50/50 chance for the fake joiner to send something in chat that has been said on the server previously.
+Picks a random player who has previously joined the game and fakes them joining the server. The mod sends a fake player joining message and adds the fake player to the tab. There is also a 50/50 chance for the fake joiner to say something in chat that has been said on the server previously.
 
 `fake_joiner_chance` by default set to `720000`
 
 `fake_joiner_enable` by default set to `true`
+
+## Random Fake Joiner
+Works like the event above, but instead of picking players and their messages from the server history, it picks these things from a list in the config file. The list consists of strings that are split into multiple parts by a semicolon. The first part always dictates the fake's name, and the other parts set the possible messages.
+
+`random_fake_joiner_chance` by default set to `720000`
+
+`random_fake_joiner_enable` by default set to `true`
+
+`random_fake_joiner_list` by default set to `"Projekt_M;BAF;wusup;Huh, wrong server;Hello?;I want to play with you;Want to be friends?", "IceBreak;Make a wish;No eyes always watches"`
