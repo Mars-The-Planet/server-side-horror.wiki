@@ -6,4 +6,6 @@ You can control whether structures from this mod can generate in the grace perio
 `grace_period_applies_to_traps` by default set to `false`
 
 ## Traps
-This mod adds 15 new traps. Some of them were inspired by a [Youtube series made by Ment](https://www.youtube.com/watch?v=gEuE5kT2x9s&list=PLSSrHRTMEfSGRPBnDtpRHJNBJwwBod-TV&index=16) that I used to watch as a kid 
+This mod adds 15 new traps. Some of them were inspired by a [Youtube series made by Ment](https://www.youtube.com/watch?v=gEuE5kT2x9s&list=PLSSrHRTMEfSGRPBnDtpRHJNBJwwBod-TV&index=16) that I used to watch as a kid.
+
+You can determine whether these traps appear in your world with `old_villages_enable` by default set to `true`
