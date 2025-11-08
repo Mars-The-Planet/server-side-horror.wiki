@@ -95,3 +95,13 @@ Works similarly to the event above, but instead of the player rejoining on a blo
 `joining_in_dungeon_chance` by default set to `140` -> the chance is one in 140 rejoins
 
 `joining_in_dungeon_enable` by default set to `true`
+
+## Removing Leaves
+Removes all leaves in a random area.
+
+`removing_leaves_chance` by default set to `2000000`
+
+`removing_leaves_enable` by default set to `false`
+
+## Random Signs
+Places random signs near players. The text on the sign is taken from a list of possible sign tests in the config file. If you want to configure this list you have to have three `\n` for every new line in every entry, and every line needs to have some text so you will need to put at least a space on every line. So the smallest possible entry looks like this: ` \n \n \n `.
