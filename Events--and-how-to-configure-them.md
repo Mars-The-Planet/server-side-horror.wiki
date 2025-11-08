@@ -56,3 +56,14 @@ Players can be struck by lightning even when the sky is clear.
 `random_lightning_chance` by default set to `1800000`
 
 `random_lightning_enable` by default set to `true`
+
+## Fake Mining and Step Noises
+Plays fake mining and step noises near random players.
+
+`fake_mining_chance` by default set to `500000`
+
+`fake_mining_enable` by default set to `true`
+
+`fake_steps_chance` by default set to `500000`
+
+`fake_steps_enable` by default set to `true`
