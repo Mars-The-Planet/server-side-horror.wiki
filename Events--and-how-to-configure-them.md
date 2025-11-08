@@ -67,3 +67,17 @@ Plays fake mining and step noises near random players.
 `fake_steps_chance` by default set to `500000`
 
 `fake_steps_enable` by default set to `true`
+
+## Setting up new traps
+Set up a new trap near a random player. It replaces only air blocks, so don't worry about it destroying your builds.
+
+`setting_up_new_traps_chance` by default set to `1500000`
+
+`setting_up_new_traps_enable` by default set to `true`
+
+## Starting Fires
+After a player wakes up, there's a chance this mod starts a fire near them.
+
+`burn_down_house_chance_per_wake_up` by default set to `100` -> the chance is one in 100 wake ups
+
+`burn_down_house_enable` by default set to `false`
