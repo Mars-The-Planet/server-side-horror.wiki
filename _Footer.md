@@ -2,3 +2,5 @@
 
 [https://www.curseforge.com/minecraft/mc-mods/sever-side-horror](![Download on CurseForge](https://i.imgur.com/pdvYSJD.png))
 
+[![Foo](https://i.imgur.com/pdvYSJD.png)](https://www.curseforge.com/minecraft/mc-mods/sever-side-horror)
+
