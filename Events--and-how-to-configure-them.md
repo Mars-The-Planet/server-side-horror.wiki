@@ -146,3 +146,16 @@ Spawns a fake player looking at a random player. When the real player looks at t
 `starer_enable` by default set to `true`
 
 `starer_list` by default set to `"Projekt_M", "IceBreak", "Filios14", "Ray857", "Harlock195", "MenT97", "DanTDM"`
+
+## Player Heads
+Spawns player heads near random players. The skin of the skull is either a skin of a player who has previously joined the server or a player from a list in the config file.
+
+`random_heads_chance` by default set to `800000`
+
+`random_heads_enable` by default set to `true`
+
+`heads_from_list_chance` by default set to `800000`
+
+`heads_from_list_enable` by default set to `true`
+
+`heads_from_list_list` by default set to `"Projekt_M", "IceBreak", "Filios14", "Ray857", "Harlock195", "MenT97", "DanTDM"`
