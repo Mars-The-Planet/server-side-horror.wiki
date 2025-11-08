@@ -1,1 +1,1 @@
-![Download on CurseForge](https://i.imgur.com/83sD0W8.png)
+![Download on CurseForge](https://i.imgur.com/83sD0W8.png) ![Download on Modrnith](https://i.imgur.com/j2GIPnt.png)
