@@ -138,3 +138,11 @@ Places random signs near players. The text on the sign is taken from a list of p
 "Projekt_M\nwas here\n \n ",
 "I am from Mars\n \n \n "
 ```
+## Starer
+Spawns a fake player looking at a random player. When the real player looks at the fake, the fake player disappears.
+
+`starer_chance` by default set to `420000`
+
+`starer_enable` by default set to `true`
+
+`starer_list` by default set to `"Projekt_M", "IceBreak", "Filios14", "Ray857", "Harlock195", "MenT97", "DanTDM"`
