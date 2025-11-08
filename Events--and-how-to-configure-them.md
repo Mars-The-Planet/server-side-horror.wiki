@@ -115,7 +115,7 @@ Places random signs near players. The text on the sign is taken from a list of p
 
 `random_signs_enable` by default set to `true`
 
-`random_signs_texts` by default set to 
+`random_signs_texts` by default set to: 
 ```
 "GG\n \n \n ",
 " \nBehind you\n \n ",
@@ -164,3 +164,30 @@ Spawns player heads near random players. The skin of the skull is either a skin 
 `heads_from_list_enable` by default set to `true`
 
 `heads_from_list_list` by default set to `"Projekt_M", "IceBreak", "Filios14", "Ray857", "Harlock195", "MenT97", "DanTDM"`
+
+## Scary sounds
+Plays a random sound from a list in the config file near random players.
+
+`scary_sound_chance` by default set to `1000000`
+
+`scary_sound_enable` by default set to `true`
+
+`scary_sound_list` by default set to: 
+```
+"minecraft:block.bell.resonate",
+"minecraft:block.bell.use",
+"minecraft:entity.tnt.primed",
+"minecraft:entity.generic.explode",
+"minecraft:entity.creeper.primed",
+"minecraft:entity.arrow.hit",
+"minecraft:item.trident.hit_ground",
+"minecraft:entity.polar_bear.ambient",
+"minecraft:entity.polar_bear.ambient_baby",
+"minecraft:item.crossbow.hit",
+"minecraft:entity.polar_bear.death",
+"minecraft:entity.polar_bear.warning",
+"minecraft:entity.dragon_fireball.explode",
+"minecraft:entity.splash_potion.break",
+"minecraft:entity.ghast.scream",
+"minecraft:entity.allay.death"
+```
