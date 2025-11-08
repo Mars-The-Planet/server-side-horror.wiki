@@ -17,7 +17,7 @@ Picks a random player who has previously joined the game and fakes them joining 
 `fake_joiner_enable` by default set to `true`
 
 ## Random Fake Joiner
-Works like the event above, but instead of picking players and their messages from the server history, it picks these things from a list in the config file. The list consists of strings that are split into multiple parts by a semicolon. The first part always dictates the fake's name, and the other parts set the possible messages.
+Works like the event above, but instead of pulling players and their messages from the server history, it pulls them from a list in the config file. The list consists of strings split by semicolons. The first part always dictates the fake's name, and the other parts set the possible messages.
 
 `random_fake_joiner_chance` by default set to `720000`
 
@@ -81,3 +81,17 @@ After a player wakes up, there's a chance this mod starts a fire near them.
 `burn_down_house_chance_per_wake_up` by default set to `100` -> the chance is one in 100 wake ups
 
 `burn_down_house_enable` by default set to `false`
+
+## Joining at the build limit
+When a player rejoins the server, they spawn at the build limit on a block of bedrock above the place they logged off.
+
+`joining_on_bedrock_chance` by default set to `70` -> the chance is one in 70 rejoins
+
+`joining_on_bedrock_enable` by default set to `true`
+
+## Joining in an underground dungeon
+Works similarly to the event above, but instead of the player rejoining on a block of bedrock, they spawn in an underground dungeon.
+
+`joining_in_dungeon_chance` by default set to `140` -> the chance is one in 140 rejoins
+
+`joining_in_dungeon_enable` by default set to `true`
