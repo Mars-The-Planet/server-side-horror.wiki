@@ -49,3 +49,10 @@ Breaks or replaces torches with redstone ones.
 `replace_torches_chance` by default set to `720000`
 
 `replace_torches_enable` by default set to `true`
+
+## Random Lightning 
+Players can be struck by lightning even when the sky is clear.
+
+`random_lightning_chance` by default set to `1800000`
+
+`random_lightning_enable` by default set to `true`
