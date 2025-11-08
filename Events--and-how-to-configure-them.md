@@ -38,3 +38,14 @@ This event can start only at midnight. When it starts, the moon stops moving, an
 `long_night_chance` by default set to `75` -> meaning the chance is one in 75 midnights
 
 `long_night_enable` by default set to `true`
+
+## Break and Replace Torches
+Breaks or replaces torches with redstone ones.
+
+`break_torches_chance` by default set to `720000`
+
+`break_torches_enable` by default set to `true`
+
+`replace_torches_chance` by default set to `720000`
+
+`replace_torches_enable` by default set to `true`
