@@ -1,1 +1,1 @@
-![Download on CurseForge](https://i.imgur.com/83sD0W8.png) ![Download on Modrnith](https://i.imgur.com/j2GIPnt.png) ![Support me on Patron](https://i.imgur.com/OY53sZO.png)
+![Download on CurseForge](https://i.imgur.com/pdvYSJD.png) ![Download on Modrnith](https://i.imgur.com/YnDEF9e.png) ![Support me on Patron](https://i.imgur.com/fAbN00y.png)
