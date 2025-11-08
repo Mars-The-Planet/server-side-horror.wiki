@@ -24,3 +24,11 @@ Works like the event above, but instead of picking players and their messages fr
 `random_fake_joiner_enable` by default set to `true`
 
 `random_fake_joiner_list` by default set to `"Projekt_M;BAF;wusup;Huh, wrong server;Hello?;I want to play with you;Want to be friends?", "IceBreak;Make a wish;No eyes always watches"`
+
+## Jump Scare
+Jump scares a random player with a face of Herobrine made from particles.
+
+
+`jumpscare_chance` by default set to `1080000`
+
+`jumpscare_enable` by default set to `true`
