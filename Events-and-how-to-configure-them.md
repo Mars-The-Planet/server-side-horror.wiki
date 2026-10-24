@@ -152,6 +152,13 @@ Spawns a fake player looking at a random player. When the real player looks at t
 
 `starer_list` by default set to `"Projekt_M", "IceBreak", "Filios14", "Ray857", "Harlock195", "MenT97", "DanTDM"`
 
+## Random Starer
+Spawns a fake player looking in the direction of a random player. When a real player looks at the fake, the fake player disappears. The fake will have a skin and a name of a player who has previosly joined the server.
+
+`starer_chance` by default set to `420000`
+
+`starer_enable` by default set to `true`
+
 ## Player Heads
 Spawns player heads near random players. The skin of the skull is either a skin of a player who has previously joined the server or a player from a list in the config file.
 
